@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - SafeWorld Ready</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="wrap">
+            <a class="logo" href="../index.html">SafeWorld Ready</a>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="contact.html">Contact</a>
+                <a href="faq.html": center>Help</a>
+            </nav>
+            <div class="auth">
+                <a class="btn-o" href="signin.html">Sign in</a>
+                <a class="btn-b" href="register.html">Register</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="formbox">
+        <h2>Register for disaster alerts</h2>
+        <form id="registerForm">
+            <label for="name">Full name</label>
+            <input type="text" id="name" required>
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+            <label for="pass">Password</label>
+            <input type="password" id="pass" required>
+            <label for="area">City / Barangay</label>
+            <input type="text" id="area" required>
+            <label>Register for alerts about:</label>
+            <div class="chk" id="types">
+                <label><input type="checkbox" value="Typhoon"> Typhoon</label>
+                <label><input type="checkbox" value="Earthquake"> Earthquake</label>
+                <label><input type="checkbox" value="Flood"> Flood</label>
+                <label><input type="checkbox" value="Landslide"> Landslide</label>
+            </div>
+            <div id="msg" class="msg"></div>
+            <button class="btn-b" type="submit">Register</button>
+        </form>
+        <p class="alt">Already registered? <a href="signin.html">Sign in</a></p>
+    </section>
+
+    <footer>&copy; SafeWorld Ready &middot; Global Disaster Preparedness and Community Safety</footer>
+    <script src="auth.js"></script>
+</body>
+</html>

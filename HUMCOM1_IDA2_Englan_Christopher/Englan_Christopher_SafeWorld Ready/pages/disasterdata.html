@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disaster Data</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="wrap">
+            <a class="logo" href="../index.html">SafeWorld Ready</a>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="news.html">News</a>
+                <a href="contact.html">Contact</a>
+                <a href="disasterdata.html" class="active">Disaster Data</a>
+                <a href="faq.html">Help</a>
+            </nav>
+            <div class="auth">
+                <a class="btn-o" href="signin.html">Sign in</a>
+                <a class="btn-b" href="register.html">Register</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="wrap sec">
+        <h2>Disaster Data</h2>
+        <p class="sub">Charts and numbers to help you prepare.</p>
+
+        <figure class="chart">
+            <h3>Sample Emergency Kit: Items by Category</h3>
+
+            <svg viewBox="0 0 480 250" role="img" aria-labelledby="kit-title kit-desc">
+                <title id="kit-title">Bar chart of items in a sample emergency kit</title>
+                <desc id="kit-desc">A sample 26-item kit has 6 water items, 8 food items, 5 first aid items, and 7 tools and documents. Food has the most items and first aid the fewest.</desc>
+
+                <g stroke="#e0e0e0">
+                    <line x1="50" y1="30" x2="450" y2="30"/>
+                    <line x1="50" y1="60" x2="450" y2="60"/>
+                    <line x1="50" y1="90" x2="450" y2="90"/>
+                    <line x1="50" y1="120" x2="450" y2="120"/>
+                    <line x1="50" y1="150" x2="450" y2="150"/>
+                </g>
+                <line x1="50" y1="180" x2="450" y2="180" stroke="#555"/>
+
+                <g font-size="12" text-anchor="end" fill="#444">
+                    <text x="44" y="184">0</text>
+                    <text x="44" y="154">2</text>
+                    <text x="44" y="124">4</text>
+                    <text x="44" y="94">6</text>
+                    <text x="44" y="64">8</text>
+                    <text x="44" y="34">10</text>
+                </g>
+
+                <g fill="#6a9a8e">
+                    <rect x="90" y="90" width="40" height="90"/>
+                    <rect x="190" y="60" width="40" height="120"/>
+                    <rect x="290" y="105" width="40" height="75"/>
+                    <rect x="390" y="75" width="40" height="105"/>
+                </g>
+
+                <g font-size="13" text-anchor="middle" fill="#222">
+                    <text x="110" y="84">6</text>
+                    <text x="210" y="54">8</text>
+                    <text x="310" y="99">5</text>
+                    <text x="410" y="69">7</text>
+                </g>
+
+                <g font-size="12" text-anchor="middle" fill="#444">
+                    <text x="110" y="198">Water</text>
+                    <text x="210" y="198">Food</text>
+                    <text x="310" y="198">First aid</text>
+                    <text x="410" y="198">Tools &amp; documents</text>
+                    <text x="250" y="226">Kit category</text>
+                    <text x="14" y="105" transform="rotate(-90 14 105)">Number of items</text>
+                </g>
+            </svg>
+
+            <figcaption><b>Source:</b> Author-created sample kit of 26 items. This is an illustrative example, not survey data.</figcaption>
+
+            <table>
+                <caption>Sample Emergency Kit Data</caption>
+                <tr><th>Category</th><th>Items</th><th>Percentage</th></tr>
+                <tr><td>Water</td><td>6</td><td>23.08%</td></tr>
+                <tr><td>Food</td><td>8</td><td>30.77%</td></tr>
+                <tr><td>First aid</td><td>5</td><td>19.23%</td></tr>
+                <tr><td>Tools &amp; documents</td><td>7</td><td>26.92%</td></tr>
+                <tr><td><b>Total</b></td><td><b>26</b></td><td><b>100%</b></td></tr>
+            </table>
+        </figure>
+    </section>
+
+    <footer>&copy; SafeWorld Ready &middot; Global Disaster Preparedness and Community Safety</footer>
+</body>
+</html>
+

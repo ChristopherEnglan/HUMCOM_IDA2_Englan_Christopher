@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - SafeWorld Ready</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="wrap">
+            <a class="logo" href="../index.html">SafeWorld Ready</a>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="news.html">News</a>
+                <a href="contact.html" class="active">Contact</a>
+                <a href="disasterdata.html">Disaster Data</a>
+                <a href="faq.html">Help</a>
+            </nav>
+            <div class="auth">
+                <a class="btn-o" href="signin.html">Sign in</a>
+                <a class="btn-b" href="register.html">Register</a>
+            </div>
+        </div>
+    </header>
+
+<section class="wrap sec">
+    <h2>Contact</h2>
+    <p class="sub">Questions or need help? Reach us here.</p>
+
+    <div class="contact-grid">
+
+        <!-- LEFT: contact details -->
+        <div class="contact">
+            <p><b>Name:</b> Christopher Laurence O Englan</p>
+            <p><b>Email:</b> <a href="mailto:Christoplaurence@gmail.com">Christoplaurence@gmail.com</a></p>
+            <p><b>Phone:</b> <a href="tel:09615862026">09615862026</a></p>
+            <p><b>Emergency hotline:</b> 911</p>
+            <p><b>Baguio City Risk Reduction Management Office (CDRRMO) RETTYNE:</b> 0927-628-0498</p>
+            <p><b>Baguio City Police Office (BCPO):</b></p>
+            <p>(074) 661-1471</p>
+            <p>0917-575-8993</p>
+            <p>0998-598-7739</p>
+        </div>
+
+        <!-- RIGHT: message form, same card style -->
+        <div class="contact">
+            <form class="contact-form" action="#" method="post">
+                <p><b>Send us a message</b></p>
+
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" placeholder="Juan Dela Cruz" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic">
+                    <option>General question</option>
+                    <option>Report incorrect information</option>
+                    <option>Suggest a safety tip</option>
+                    <option>Partnership / feedback</option>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+
+                <button type="submit" class="btn-b">Send message</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+    <footer>&copy; SafeWorld Ready &middot; Global Disaster Preparedness and Community Safety</footer>
+</body>
+</html>

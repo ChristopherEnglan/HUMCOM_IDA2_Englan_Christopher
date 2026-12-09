@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in - SafeWorld Ready</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="wrap">
+            <a class="logo" href="../index.html">SafeWorld Ready</a>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="contact.html">Contact</a>
+                <a href="faq.html">Help</a>
+            </nav>
+            <div class="auth">
+                <a class="btn-o" href="signin.html">Sign in</a>
+                <a class="btn-b" href="register.html">Register</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="formbox">
+        <h2>Sign in</h2>
+        <form id="signinForm">
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+            <label for="pass">Password</label>
+            <input type="password" id="pass" required>
+            <div id="msg" class="msg"></div>
+            <button class="btn-b" type="submit">Sign in</button>
+        </form>
+        <p class="alt">No account? <a href="register.html">Register</a></p>
+    </section>
+
+    <footer>&copy; SafeWorld Ready &middot; Global Disaster Preparedness and Community Safety</footer>
+    <script src="auth.js"></script>
+</body>
+</html>
