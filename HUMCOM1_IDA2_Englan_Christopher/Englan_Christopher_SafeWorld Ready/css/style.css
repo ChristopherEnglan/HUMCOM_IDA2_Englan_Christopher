@@ -264,7 +264,108 @@ nav a.active {
 .contact p {
     margin: 10px 0;
 }
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
 
+.contact-grid .contact {
+    max-width: none;
+    width: 100%;
+}
+
+/* message form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form p {
+    margin-top: 0;
+}
+
+.contact-form label {
+    font-weight: bold;
+    font-size: 14px;
+    margin: 12px 0 6px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #bbbbbb;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    align-self: flex-start;
+    margin-top: 18px;
+    font-family: inherit;
+}
+
+@media (max-width: 800px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ---------- CHART ---------- */
+
+.chart {
+    max-width: 1100px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 30px;
+    margin: 30px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.chart h3 {
+    margin-bottom: 10px;
+    color: var(--ink);
+}
+
+.chart svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.chart figcaption {
+    font-size: 13px;
+    color: #555555;
+    margin: 20px 0 20px;
+}
+
+.chart table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 20px;
+    color: var(--ink);
+}
+
+.chart caption {
+    text-align: left;
+    font-weight: bold;
+    padding-bottom: 6px;
+}
+
+.chart th,
+.chart td {
+    border: 1px solid #bbbbbb;
+    padding: 15px;
+    text-align: left;
+}
 
 /* ---------- KNOW YOUR LOCAL HAZARDS ---------- */
 
@@ -407,26 +508,39 @@ nav a.active {
 }
 
 
-/* ---------- SAFETY TIPS PAGES ---------- */
+/* ---------- FAQ ---------- */
 
-.tips {
+.faq {
     max-width: 760px;
+    margin-bottom: 20px;
+}
+
+.faq details {
     background-color: white;
-    padding: 26px;
-    border-radius: 14px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    border-radius: 12px;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 }
 
-.tips h3 {
-    margin: 18px 0 6px;
+.faq summary {
+    cursor: pointer;
+    font-weight: bold;
 }
 
-.tips ul {
-    padding-left: 22px;
-    line-height: 1.7;
+.faq details p {
+    margin-top: 10px;
+    line-height: 1.5;
+    color: #444444;
 }
 
+.faq-contact {
+    max-width: 760px;
+}
 
+.faq-contact h3 {
+    margin-bottom: 6px;
+}
 /* ---------- SIGN IN / REGISTER ---------- */
 
 .formbox {
